@@ -1,0 +1,6 @@
+### File structure and organization
+...
+
+### Adding Discord commands
+...
+
