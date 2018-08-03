@@ -1,5 +1,5 @@
-## Setting up the Python middle-man server
+### Setting up the Python middle-man server
 ...
 
-## Setting up the PAWN client
+### Setting up the PAWN client
 ...
