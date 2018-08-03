@@ -1,0 +1,1 @@
+The Python API allows you to create custom functions such as the already defined functions, `Discord_SendPlayerMessage(...)` in PAWN. This part is done in Python because Python formats the output to Discord. Any data required for the output is sent from PAWN.
